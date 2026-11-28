@@ -88,7 +88,3 @@ The Windows installer will be generated in:
 ```text
 src-tauri/target/release/bundle/nsis/
 ```
-
-## License
-
-MIT License
